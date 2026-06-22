@@ -1,0 +1,24 @@
+Project Title: Titanic Survival Prediction
+
+Problem Statement:
+Predict whether a passenger survived the Titanic disaster using machine learning.
+
+Approach:
+1. Collected the Titanic dataset.
+2. Performed exploratory data analysis.
+3. Handled missing values.
+4. Encoded categorical variables.
+5. Split the dataset into training and testing sets.
+6. Trained a Logistic Regression model.
+7. Evaluated model performance using accuracy and classification metrics.
+
+Results:
+The model successfully predicted passenger survival with good accuracy.
+
+Insights:
+- Passenger class significantly affected survival chances.
+- Female passengers had higher survival rates.
+- Younger passengers tended to have better survival probabilities.
+
+Conclusion:
+This project demonstrated a complete machine learning workflow from data preprocessing to model evaluation.
